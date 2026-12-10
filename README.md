@@ -1,63 +1,42 @@
-<div align="center">
+```text
+┌──(naoneinoo㉿github)-[~]
+└─$ neofetch --mini
 
-# `naoneinoo`
-
-`$ whoami`
-
-**student / tech enthusiast**
-
-Still a student. Not here to impress.  
-Here to experiment, break things, and figure it out.
-
-</div>
-
----
-
-### `$ cat about.txt`
-
-```bash
-Name      : Daniel
-Status    : Student
-Interests : Linux, Kotlin, OpenCode
-Mindset   : Learn by experimenting.
+  naoneinoo@github
+  -------------------------
+  role     student / tech enthusiast
+  focus    experiment · break things · figure it out
+  status   learning, building, iterating
+  motto    no noise. just work.
 ```
 
-### `$ ls ./tech-stack`
+<table>
+  <tr>
+    <td valign="top" width="50%">
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/OpenCode-333333?style=for-the-badge&logoColor=white" alt="OpenCode" />
+#### `> toolbox --list`
+
+<p>
+  <a href="https://www.kali.org/"><img src="https://img.shields.io/badge/Kali_Linux-111827?style=flat-square&logo=kalilinux&logoColor=557C94" alt="Kali Linux" /></a><br/>
+  <a href="https://archlinux.org/"><img src="https://img.shields.io/badge/Arch_Linux-111827?style=flat-square&logo=archlinux&logoColor=1793D1" alt="Arch Linux" /></a><br/>
+  <a href="https://kotlinlang.org/"><img src="https://img.shields.io/badge/Kotlin-111827?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin" /></a><br/>
+  <a href="https://opencode.ai/"><img src="https://img.shields.io/badge/OpenCode-111827?style=flat-square&logo=opencode&logoColor=E6EDF3" alt="OpenCode" /></a>
 </p>
 
----
+   </td>
+   <td valign="top" width="50%">
 
-### `$ ./github-stats.sh`
+#### `> ls ./projects`
 
-<div align="center">
+<pre>.
+└── (empty)
+    projects will land
+    here when ready.</pre>
 
-<img src="https://github-readme-stats.vercel.app/api?username=naoneinoo&show_icons=true&theme=transparent&hide_border=true&title_color=39D353&icon_color=39D353&text_color=AAAAAA" height="165" />
+<a href="https://github.com/naoneinoo?tab=repositories"><img src="https://img.shields.io/badge/browse_repositories_%E2%86%92-111827?style=flat-square&logo=github&logoColor=E6EDF3" alt="Browse repositories" /></a>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=naoneinoo&layout=compact&theme=transparent&hide_border=true&title_color=39D353&text_color=AAAAAA" height="165" />
+   </td>
+  </tr>
+</table>
 
-</div>
-
----
-
-### `$ ls ./projects`
-
-```bash
-[!] Currently exploring and building.
-[ ] More projects coming soon.
-```
-
----
-
-### `$ exit`
-
-<div align="center">
-
-`"No noise. Just work."`
-
-</div>
+<sub><code>└─$ echo "still learning."</code></sub>
