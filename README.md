@@ -7,10 +7,10 @@
 └─$ whoami
 
   Name      :  Daniel (naoneinoo)
-  Role      :  Student & tech enthusiast
+  Role      :  Cyber Security Enthusiast
   Focus     :  Learning by building, breaking, and improving
-  Approach  :  Hands-on experiments, clean fundamentals, steady growth
-  Motto     :  no noise. just work.
+  Approach  :  Hands-on labs, clean fundamentals, steady growth
+  Motto     :  break it. understand it. secure it.
 
 ┌──(naoneinoo㉿github)-[~]
 └─$ ls ./toolbox
