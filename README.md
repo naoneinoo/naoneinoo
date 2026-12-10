@@ -7,11 +7,11 @@ naoneinoo@github:~$ whoami
 ```
 
 <table>
-  <tr><td><b>name</b></td><td>naoneinoo</td></tr>
-  <tr><td><b>role</b></td><td>student / tech enthusiast</td></tr>
-  <tr><td><b>focus</b></td><td>experiment · break things · figure it out</td></tr>
-  <tr><td><b>status</b></td><td>learning, building, iterating</td></tr>
-  <tr><td><b>motto</b></td><td><code>no noise. just work.</code></td></tr>
+  <tr><td><b>Name</b></td><td>Daniel (naoneinoo)</td></tr>
+  <tr><td><b>Role</b></td><td>Student &amp; tech enthusiast</td></tr>
+  <tr><td><b>Focus</b></td><td>Learning by building, breaking, and improving</td></tr>
+  <tr><td><b>Approach</b></td><td>Hands-on experiments, clean fundamentals, steady growth</td></tr>
+  <tr><td><b>Motto</b></td><td><code>no noise. just work.</code></td></tr>
 </table>
 
 ```console
