@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=90&text=naoneinoo&fontSize=64&fontColor=D4AF37&desc=%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80&descSize=18&descAlignY=92&descColor=8B0000" width="70%" alt="naoneinoo" />
+  <img src="./naoneinoo-banner.svg" width="100%" alt="naoneinoo" />
 </div>
 
 ```console
@@ -27,4 +27,4 @@ naoneinoo@github:~$ ls ./toolbox
 
 ```console
 naoneinoo@github:~$ █
-```****
+```
