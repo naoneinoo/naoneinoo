@@ -1,53 +1,45 @@
-::: {align="left"}
-``` text
-┌──(naoneinoo㉿github)-[~]
-└─$ whoami
-```
+<div align="center">
 
-# naoneinoo
+# `naoneinoo`
 
-`student / tech enthusiast`
+### `$ whoami`
 
-Still a student. Not here to impress.\
-Here to experiment, break things, and figure it out.
+`student` / `tech enthusiast`
 
-------------------------------------------------------------------------
+*Still a student. Not here to impress.*
+*Here to experiment, break things, and figure it out.*
 
-``` bash
-┌─[ TECH / TOOLS ]
-└──$ ls -la ./toolbox
-```
+</div>
 
-```{=html}
+---
+
+### `$ cat about.txt`
+
+```bash
+Name      : Daniel
+Status    : Student
+Interests : Linux, Development, AI Coding Tools
+Mindset   : Learn by experimenting.
+
+"$ ls ./tech-stack"
+
 <p align="left">
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCode-333333?style=for-the-badge&logoColor=white" />
+</p>"$ ./github-stats.sh"
+
+<div align="center"><img height="160" src="https://github-readme-stats.vercel.app/api?username=naoneinoo&show_icons=true&theme=transparent&hide_border=true&title_color=39D353&icon_color=39D353&text_color=AAAAAA" /><img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naoneinoo&layout=compact&theme=transparent&hide_border=true&title_color=39D353&text_color=AAAAAA" /></div>"$ ls ./projects"
+
+[!] Currently exploring and building.
+[ ] More projects coming soon.
+
+"$ exit"
+
+"No noise. Just work."
+
+<div align="center">"EOF"
+
+</div>
 ```
-`<img src="https://img.shields.io/badge/Kali_Linux-111827?style=for-the-badge&logo=kalilinux&logoColor=557C94" alt="Kali Linux" />`{=html}
-`<img src="https://img.shields.io/badge/Arch_Linux-111827?style=for-the-badge&logo=archlinux&logoColor=1793D1" alt="Arch Linux" />`{=html}
-`<img src="https://img.shields.io/badge/Kotlin-111827?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />`{=html}
-`<img src="https://img.shields.io/badge/OpenCode-111827?style=for-the-badge&logo=opencode&logoColor=E6EDF3" alt="OpenCode" />`{=html}
-```{=html}
-</p>
-```
-
-------------------------------------------------------------------------
-
-``` bash
-┌─[ PROJECTS ]
-└──$ find ./projects -maxdepth 1 -type d
-```
-
-Currently exploring and building.
-
-Projects will be added here when they're ready.
-
-[Browse my repositories](https://github.com/naoneinoo?tab=repositories)
-
-------------------------------------------------------------------------
-
-``` text
-└─$ _
-```
-
-`<sub>`{=html}no noise. just work.`</sub>`{=html}
-:::
-<!-- profile readme update -->
