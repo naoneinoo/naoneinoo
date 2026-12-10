@@ -1,35 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
   <defs>
     <linearGradient id="bloodGold" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
-      <stop offset="45%" style="stop-color:#D4AF37;stop-opacity:1" />
-      <stop offset="75%" style="stop-color:#8B0000;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#4a0000;stop-opacity:1" />
+      <stop offset="0%" style="stop-color:#FFE27A;stop-opacity:1" />
+      <stop offset="35%" style="stop-color:#D4AF37;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#A10000;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5A0000;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#120202;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0a0a0a;stop-opacity:1" />
     </linearGradient>
     <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" style="stop-color:#2b0000;stop-opacity:0" />
-      <stop offset="20%" style="stop-color:#8B0000;stop-opacity:1" />
-      <stop offset="50%" style="stop-color:#D4AF37;stop-opacity:1" />
-      <stop offset="80%" style="stop-color:#8B0000;stop-opacity:1" />
+      <stop offset="15%" style="stop-color:#8B0000;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="85%" style="stop-color:#8B0000;stop-opacity:1" />
       <stop offset="100%" style="stop-color:#2b0000;stop-opacity:0" />
     </linearGradient>
     <filter id="glow">
-      <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+      <feGaussianBlur stdDeviation="2.8" result="coloredBlur"/>
       <feMerge>
         <feMergeNode in="coloredBlur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
   </defs>
-  <rect width="1200" height="260" fill="#0d0d0d"/>
-  <rect x="40" y="18" width="1120" height="224" rx="6" fill="none" stroke="url(#lineGrad)" stroke-width="1.5" opacity="0.8"/>
-  <g font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="20" fill="url(#bloodGold)" filter="url(#glow)" xml:space="preserve">
-    <text x="60" y="72">███╗   ██╗ █████╗  ██████╗ ███╗   ██╗███████╗██╗███╗   ██╗ ██████╗  ██████╗</text>
-    <text x="60" y="96">████╗  ██║██╔══██╗██╔═══██╗████╗  ██║██╔════╝██║████╗  ██║██╔═══██╗██╔═══██╗</text>
-    <text x="60" y="120">██╔██╗ ██║███████║██║   ██║██╔██╗ ██║█████╗  ██║██╔██╗ ██║██║   ██║██║   ██║</text>
-    <text x="60" y="144">██║╚██╗██║██╔══██║██║   ██║██║╚██╗██║██╔══╝  ██║██║╚██╗██║██║   ██║██║   ██║</text>
-    <text x="60" y="168">██║ ╚████║██║  ██║╚██████╔╝██║ ╚████║███████╗██║██║ ╚████║╚██████╔╝╚██████╔╝</text>
-    <text x="60" y="192">╚═╝  ╚═══╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝╚══════╝╚═╝╚═╝  ╚═══╝ ╚═════╝  ╚═════╝</text>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect x="28" y="20" width="1144" height="280" rx="10" fill="none" stroke="url(#lineGrad)" stroke-width="1.8" opacity="0.95"/>
+  <rect x="28" y="20" width="1144" height="280" rx="10" fill="none" stroke="#D4AF37" stroke-width="0.5" opacity="0.15"/>
+  <g font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="24" fill="url(#bloodGold)" filter="url(#glow)" xml:space="preserve">
+    <text x="52" y="92">███╗   ██╗ █████╗  ██████╗ ███╗   ██╗███████╗██╗███╗   ██╗ ██████╗  ██████╗</text>
+    <text x="52" y="122">████╗  ██║██╔══██╗██╔═══██╗████╗  ██║██╔════╝██║████╗  ██║██╔═══██╗██╔═══██╗</text>
+    <text x="52" y="152">██╔██╗ ██║███████║██║   ██║██╔██╗ ██║█████╗  ██║██╔██╗ ██║██║   ██║██║   ██║</text>
+    <text x="52" y="182">██║╚██╗██║██╔══██║██║   ██║██║╚██╗██║██╔══╝  ██║██║╚██╗██║██║   ██║██║   ██║</text>
+    <text x="52" y="212">██║ ╚████║██║  ██║╚██████╔╝██║ ╚████║███████╗██║██║ ╚████║╚██████╔╝╚██████╔╝</text>
+    <text x="52" y="242">╚═╝  ╚═══╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝╚══════╝╚═╝╚═╝  ╚═══╝ ╚═════╝  ╚═════╝</text>
   </g>
-  <text x="600" y="232" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="14" fill="#C9A86A" letter-spacing="6">student / tech enthusiast</text>
+  <line x1="120" y1="266" x2="1080" y2="266" stroke="url(#lineGrad)" stroke-width="1" opacity="0.7"/>
+  <text x="600" y="292" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="15" fill="#D4AF37" letter-spacing="8">STUDENT  /  TECH ENTHUSIAST</text>
 </svg>
