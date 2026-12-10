@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bloodGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="45%" style="stop-color:#D4AF37;stop-opacity:1" />
+      <stop offset="75%" style="stop-color:#8B0000;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4a0000;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#2b0000;stop-opacity:0" />
+      <stop offset="20%" style="stop-color:#8B0000;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#D4AF37;stop-opacity:1" />
+      <stop offset="80%" style="stop-color:#8B0000;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2b0000;stop-opacity:0" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="260" fill="#0d0d0d"/>
+  <rect x="40" y="18" width="1120" height="224" rx="6" fill="none" stroke="url(#lineGrad)" stroke-width="1.5" opacity="0.8"/>
+  <g font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="20" fill="url(#bloodGold)" filter="url(#glow)" xml:space="preserve">
+    <text x="60" y="72">███╗   ██╗ █████╗  ██████╗ ███╗   ██╗███████╗██╗███╗   ██╗ ██████╗  ██████╗</text>
+    <text x="60" y="96">████╗  ██║██╔══██╗██╔═══██╗████╗  ██║██╔════╝██║████╗  ██║██╔═══██╗██╔═══██╗</text>
+    <text x="60" y="120">██╔██╗ ██║███████║██║   ██║██╔██╗ ██║█████╗  ██║██╔██╗ ██║██║   ██║██║   ██║</text>
+    <text x="60" y="144">██║╚██╗██║██╔══██║██║   ██║██║╚██╗██║██╔══╝  ██║██║╚██╗██║██║   ██║██║   ██║</text>
+    <text x="60" y="168">██║ ╚████║██║  ██║╚██████╔╝██║ ╚████║███████╗██║██║ ╚████║╚██████╔╝╚██████╔╝</text>
+    <text x="60" y="192">╚═╝  ╚═══╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝╚══════╝╚═╝╚═╝  ╚═══╝ ╚═════╝  ╚═════╝</text>
+  </g>
+  <text x="600" y="232" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="14" fill="#C9A86A" letter-spacing="6">student / tech enthusiast</text>
+</svg>
